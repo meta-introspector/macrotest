@@ -4,3 +4,4 @@ Cargo.lock
 *.iml
 *.ipr
 *.iws
+process-repo.log
